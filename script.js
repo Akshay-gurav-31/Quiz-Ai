@@ -1,4 +1,4 @@
-const GEMINI_API_KEY = "AIzaSyCLc_LRc2giTjUkG0p7kez2nAKN4JOttZ8";
+const GEMINI_API_KEY = "AIzaSyDHdGl9hZvD4Y-G2ysGPoSL9OPleyYSKJY";
 const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${GEMINI_API_KEY}`;
 
 const themeToggle = document.getElementById("themeToggle");
